@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisaGo - خدمات اخذ ویزا و اقامت</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- بارگذاری -->
+    <div class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- نوار بالایی -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> 021-12345678</span>
+                    <span><i class="fas fa-envelope"></i> info@visago.com</span>
+                    <span><i class="fas fa-clock"></i> ساعت کاری: ۹ صبح تا ۶ عصر</span>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- هدر -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <h1><i class="fas fa-passport"></i> Visa<span>Go</span></h1>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">خانه</a></li>
+                    <li class="dropdown">
+                        <a href="#">خدمات ویزا <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">ویزای کاری ایران</a></li>
+                            <li><a href="#">ویزای عراق</a></li>
+                            <li><a href="#">ویزای شینگن</a></li>
+                            <li><a href="#">ویزای آلمان</a></li>
+                            <li><a href="#">ویزای ترکیه</a></li>
+                            <li><a href="#">ویزای کانادا</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">خدمات اقامت <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">اخذ اقامت ایران</a></li>
+                            <li><a href="#">دفترچه اقامت</a></li>
+                            <li><a href="#">اقامت تحصیلی</a></li>
+                            <li><a href="#">اقامت سرمایه‌گذاری</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pages/about.html">درباره ما</a></li>
+                    <li><a href="pages/blog.html">وبلاگ</a></li>
+                    <li><a href="pages/contact.html">تماس با ما</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="#" class="btn btn-primary">مشاوره رایگان</a>
+                    <div class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش اصلی -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">راهی آسان برای اخذ <span>ویزا</span> و <span>اقامت</span></h2>
+                    <p class="hero-description">با سال‌ها تجربه در زمینه اخذ ویزا و اقامت کشورهای مختلف، همراه مطمئن شما در این مسیر هستیم.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary btn-large">شروع فرآیند</a>
+                        <a href="#" class="btn btn-secondary btn-large">مشاهده خدمات</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-visa.png" alt="Visa and Passport">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش آمار -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="stat-number">+۳۰</h3>
+                    <p class="stat-text">کشور مقصد</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3 class="stat-number">+۵۰۰۰</h3>
+                    <p class="stat-text">مشتری راضی</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="stat-number">+۹۸%</h3>
+                    <p class="stat-text">موفقیت دریزا</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number">۱۵</h3>
+                    <p class="stat-text">سال تجربه</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- خدمات اصلی -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">خدمات تخصصی ما</h2>
+                <p class="section-subtitle">با VisaGo سفر به رویاهایتان را آغاز کنید</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- کارت خدمات -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="service-title">ویزای کاری ایران</h3>
+                    <p class="service-description">اخذ ویزای کاری ایران برای اتباع خارجی با تضمین صدور ویزا</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="service-title">ویزای عراق</h3>
+                    <p class="service-description">انواع ویزای عراق شامل توریستی، زیارتی، تجاری و کاری</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flag-eu"></i>
+                    </div>
+                    <h3 class="service-title">ویزای شینگن</h3>
+                    <p class="service-description">اخذ ویزای شینگن برای سفر به کشورهای حوزه شینگن</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3 class="service-title">ویزای آلمان</h3>
+                    <p class="service-description">ویزای آلمان برای مقاصد مختلف کاری، تحصیلی و توریستی</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-title">اخذ اقامت ایران</h3>
+                    <p class="service-description">اقامت دائم و موقت ایران برای اتباع خارجی با خدمات کامل</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="service-title">دفترچه اقامت</h3>
+                    <p class="service-description">تمدید و دریافت دفترچه اقامت برای اتباع خارجی مقیم ایران</p>
+                    <a href="#" class="service-link">اطلاعات بیشتر <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- مراحل کار -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مراحل اخذ ویزا با VisaGo</h2>
+                <p class="section-subtitle">فرآیند ساده و شفاف از شروع تا دریافت ویزا</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">۱</div>
+                    <div class="step-content">
+                        <h3 class="step-title">مشاوره اولیه</h3>
+                        <p class="step-description">تماس با کارشناسان ما و دریافت مشاوره رایگان</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">۲</div>
+                    <div class="step-content">
+                        <h3 class="step-title">ارزیابی مدارک</h3>
+                        <p class="step-description">بررسی شرایط و مدارک توسط تخصصی‌ترین تیم</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">۳</div>
+                    <div class="step-content">
+                        <h3 class="step-title">تکمیل پرونده</h3>
+                        <p class="step-description">تکمیل فرم‌ها و مدارک مورد نیاز با راهنمایی ما</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">۴</div>
+                    <div class="step-content">
+                        <h3 class="step-title">دریافت ویزا</h3>
+                        <p class="step-description">پیگیری و دریافت ویزا از سفارت یا کنسولگری</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- سوالات متداول -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">سوالات متداول</h2>
+                <p class="section-subtitle">پاسخ به پرتکرارترین سوالات شما</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>مدت زمان اخذ ویزای شینگن چقدر است؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>مدت زمان اخذ ویزای شینگن معمولاً بین ۱۰ تا ۱۵ روز کاری است، اما این زمان بسته به کشور مقصد و شرایط خاص هر پرونده ممکن است متفاوت باشد. ما با تسریع فرآیندهای اداری، این زمان را به حداقل می‌رسانیم.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>برای ویزای کاری ایران چه مدارکی لازم است؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>مدارک مورد نیاز شامل پاسپورت معتبر، عکس، فرم تکمیل شده درخواست ویزا، دعوتنامه از شرکت ایرانی، مدارک شرکت دعوت‌کننده و گواهی سلامت می‌باشد. کارشناسان ما لیست کامل مدارک را در جلسه مشاوره ارائه می‌دهند.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>تفاوت اقامت موقت و دائم ایران چیست؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>اقامت موقت معمولاً برای مدت یک سال صادر می‌شود و قابل تمدید است. اقامت دائم برای افرادی است که شرایط خاصی مانند ازدواج با تبعه ایرانی یا سرمایه‌گذاری قابل توجه در ایران را دارند و نیازی به تمدید سالانه ندارد.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>هزینه خدمات VisaGo چگونه محاسبه می‌شود؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>هزینه خدمات بر اساس نوع ویزا، کشور مقصد و پیچیدگی پرونده محاسبه می‌شود. ما پس از ارزیابی اولیه، هزینه نهایی را به صورت شفاف اعلام می‌کنیم. این هزینه شامل تمام مراحل از مشاوره تا دریافت ویزا می‌باشد.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فرم درخواست مشاوره -->
+    <section class="consultation">
+        <div class="container">
+            <div class="consultation-content">
+                <div class="consultation-text">
+                    <h2 class="consultation-title">برای مشاوره رایگان فرم زیر را پر کنید</h2>
+                    <p class="consultation-description">کارشناسان ما در کمتر از ۲۴ ساعت با شما تماس خواهند گرفت.</p>
+                </div>
+                <div class="consultation-form">
+                    <form id="consultationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="نام و نام خانوادگی" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="شماره تماس" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" placeholder="آدرس ایمیل" required>
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="" disabled selected>نوع خدمات مورد نیاز</option>
+                                    <option value="iran-work">ویزای کاری ایران</option>
+                                    <option value="iraq">ویزای عراق</option>
+                                    <option value="schengen">ویزای شینگن</option>
+                                    <option value="germany">ویزای آلمان</option>
+                                    <option value="iran-residence">اخذ اقامت ایران</option>
+                                    <option value="residence-book">دفترچه اقامت</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="توضیحات (اختیاری)" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-block">درخواست مشاوره رایگان</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h2><i class="fas fa-passport"></i> Visa<span>Go</span></h2>
+                    </div>
+                    <p class="footer-description">VisaGo با سال‌ها تجربه در زمینه اخذ ویزا و اقامت کشورهای مختلف، همراه مطمئن شما در این مسیر هستیم. ما با تیمی متخصص و دانش به‌روز، پیچیدگی‌های اداری را برای شما آسان می‌کنیم.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">لینک‌های سریع</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="#services">خدمات ما</a></li>
+                        <li><a href="pages/about.html">درباره ما</a></li>
+                        <li><a href="#faq">سوالات متداول</a></li>
+                        <li><a href="pages/blog.html">وبلاگ</a></li>
+                        <li><a href="pages/contact.html">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">خدمات ما</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">ویزای کاری ایران</a></li>
+                        <li><a href="#">ویزای عراق</a></li>
+                        <li><a href="#">ویزای شینگن</a></li>
+                        <li><a href="#">ویزای آلمان</a></li>
+                        <li><a href="#">اخذ اقامت ایران</a></li>
+                        <li><a href="#">دفترچه اقامت</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">تماس با ما</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳۴</li>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@visago.com</li>
+                        <li><i class="fas fa-clock"></i> شنبه تا چهارشنبه: ۹ صبح تا ۶ عصر</li>
+                        <li><i class="fas fa-clock"></i> پنجشنبه: ۹ صبح تا ۲ بعدازظهر</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© ۲۰۲۳ کلیه حقوق برای VisaGo محفوظ است.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">حریم خصوصی</a>
+                    <a href="#">قوانین و مقررات</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- دکمه بازگشت به بالا -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="faq.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
