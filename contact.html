@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با ما - VisaGo</title>
+    <!-- متا تگ‌های لوگو برای شبکه‌های اجتماعی -->
+<meta property="og:image" content="logo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="variables.css">
+    <link rel="icon" type="image/x-icon" href="fav.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+    <!-- بارگذاری صفحه -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="visa-logo">
+                <span>Visa</span>
+                <span class="go">Go</span>
+            </div>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- نوار بالایی -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+    <img src="logo.png" alt="VisaGo Logo" class="logo-img">
+    <span class="logo-text">VisaGo</span>
+</a>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">خانه</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">خدمات</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">درباره ما</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">وبلاگ</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link active">تماس با ما</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- هیرو تماس -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">تماس با ما</h1>
+            <p class="page-subtitle">برای دریافت مشاوره رایگان یا پرسش سوالات خود با ما در ارتباط باشید</p>
+        </div>
+    </section>
+
+    <!-- اطلاعات تماس -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="contact-title">آدرس دفتر</h3>
+                    <p class="contact-detail"></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="contact-title">تلفن تماس</h3>
+                    <p class="contact-detail"></p>
+                    <p class="contact-detail"></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="contact-title">ایمیل</h3>
+                    <p class="contact-detail">info@visago.com</p>
+                    <p class="contact-detail">support@visago.com</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="contact-title"></h3>
+                    <p class="contact-detail"></p>
+                    <p class="contact-detail"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فرم تماس و نقشه -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-container">
+                <div class="form-side">
+                    <h2 class="form-title">فرم درخواست مشاوره</h2>
+                    <p class="form-subtitle">فرم زیر را پر کنید تا در اولین فرصت با شما تماس بگیریم.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">نام و نام خانوادگی *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">شماره تماس *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">آدرس ایمیل</label>
+                                <input type="email" id="email" name="email">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">نوع خدمات مورد نظر *</label>
+                            <select id="service" name="service" required>
+                                <option value="">لطفا انتخاب کنید</option>
+                                <option value="schengen">ویزای شینگن</option>
+                                <option value="germany">ویزای آلمان</option>
+                                <option value="iraq">ویزای عراق</option>
+                                <option value="iran">اقامت ایران</option>
+                                <option value="other">سایر خدمات</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">پیام شما *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="لطفاً درخواست خود را به طور کامل شرح دهید..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent">با <a href="#">قوانین و مقررات</a> VisaGo موافقم.</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">ارسال درخواست</button>
+                    </form>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+                
+                <div class="map-side">
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>نقشه موقعیت دفتر VisaGo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h3>از طریق شبکه‌های اجتماعی با ما در ارتباط باشید</h3>
+                        <div class="social-buttons">
+                            <a href="#" class="social-button instagram">
+                                <i class="fab fa-instagram"></i>
+                                اینستاگرام
+                            </a>
+                            <a href="#" class="social-button telegram">
+                                <i class="fab fa-telegram"></i>
+                                تلگرام
+                            </a>
+                            <a href="#" class="social-button whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                واتس‌اپ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- سوالات متداول تماس -->
+    <section class="contact-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">سوالات متداول درباره تماس با ما</h2>
+                <p class="section-subtitle">پاسخ به رایج‌ترین سوالات در مورد شیوه ارتباط با VisaGo</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>آیا مشاوره اولیه رایگان است؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بله، اولین جلسه مشاوره به صورت کاملاً رایگان و به مدت ۳۰ دقیقه برگزار می‌شود. در این جلسه شرایط شما ارزیابی شده و بهترین راهکار ارائه می‌شود.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>چقدر طول می‌کشد تا به درخواست من پاسخ داده شود؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>درخواست‌های دریافتی حداکثر در مدت ۲۴ ساعت کاری (به غیر از تعطیلات) بررسی شده و با شما تماس گرفته می‌شود.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>آیا امکان مشاوره آنلاین یا تلفنی وجود دارد؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بله، پس از ثبت درخواست، همکاران ما با شما تماس گرفته و در مورد زمان و روش مشاوره (حضوری، تلفنی یا آنلاین) با شما هماهنگی می‌کنند.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                                    <div class="footer-logo">
+    <img src="logo.png" alt="VisaGo Logo" class="footer-logo-img">
+    <span class="logo-text">VisaGo</span>
+</div>
+                    <p class="footer-description">
+                        VisaGo با سال‌ها تجربه در زمینه اخذ ویزای کشورهای مختلف، راهی مطمئن برای سفرهای بین‌المللی شماست.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">لینک‌های سریع</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="services.html">خدمات</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="blog.html">وبلاگ</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">خدمات ما</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#schengen">ویزای شینگن</a></li>
+                        <li><a href="services.html#germany">ویزای آلمان</a></li>
+                        <li><a href="services.html#iraq">ویزای عراق</a></li>
+                        <li><a href="services.html#iran">اقامت ایران</a></li>
+                        <li><a href="services.html">سایر خدمات</a></li>
+                    </ul>
+                </div>
+                 <!-- 
+                <div class="footer-section">
+                    <h3 class="footer-title">تماس با ما</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</li>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@visago.com</li>
+                        <li><i class="fas fa-clock"></i> شنبه تا چهارشنبه: ۹ صبح تا ۶ عصر</li>
+                    </ul>
+                </div>
+            </div>
+            -->
+            <div class="footer-bottom">
+                <p>کلیه حقوق این سایت متعلق به VisaGo می‌باشد. © ۱۴۰۳</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- دکمه بازگشت به بالا -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
